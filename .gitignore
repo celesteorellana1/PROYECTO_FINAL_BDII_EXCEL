@@ -1,0 +1,7 @@
+*.pbix
+*.csv
+*.xlsx
+*.bak
+*.zip
+__pycache__/
+*.pyc
